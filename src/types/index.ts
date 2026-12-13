@@ -48,13 +48,17 @@ export interface Highlight {
 
 export interface Project {
   title: string;
+  slug: string;
   role: string;
   description: string;
+  longDescription?: string;
   image: string;
   technologies: SkillName[];
   liveUrl?: string;
   githubUrl: string;
   featured?: boolean;
+  highlights?: string[];
+  screenshots?: { src: string; alt: string }[];
 }
 
 export interface TechItem {

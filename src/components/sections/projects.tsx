@@ -13,15 +13,13 @@ import { buttonVariants } from '@/components/ui/button';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
 
 function ProjectCard({ project }: { project: Project }) {
-  const href = project.liveUrl ?? project.githubUrl;
+  const href = `/projects/${project.slug}`;
 
   return (
     <article className="h-full">
       <SpotlightCard className="group flex h-full w-full flex-col gap-2 transition-all duration-300 hover:-translate-y-0.5 hover:border-foreground/20 hover:shadow-md">
-        <a
+        <Link
           href={href}
-          target="_blank"
-          rel="noopener noreferrer"
           aria-label={project.title}
           className="block overflow-hidden rounded-lg border border-border"
         >
@@ -32,19 +30,17 @@ function ProjectCard({ project }: { project: Project }) {
             height={400}
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
             unoptimized={project.image.endsWith('.svg')}
-            className="h-40 w-full object-cover object-top transition-transform duration-500 ease-out group-hover/image:scale-105"
+            className="h-40 w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105"
           />
-        </a>
+        </Link>
 
         <div className="mt-1 flex flex-1 flex-col px-2">
-          <a
+          <Link
             href={href}
-            target="_blank"
-            rel="noopener noreferrer"
             className="rounded-sm text-lg font-semibold leading-none tracking-tight text-foreground outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring/50"
           >
             {project.title}
-          </a>
+          </Link>
           <p className="mt-1.5 text-xs font-semibold text-foreground/80">{project.role}</p>
           <p className="mt-1 text-sm text-muted-foreground">{project.description}</p>
 

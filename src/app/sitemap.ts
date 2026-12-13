@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { highlights } from '@/data';
+import { highlights, projects } from '@/data';
 import { SITE_URL } from '@/lib/seo';
 
 const routes = ['', '/experience', '/projects', '/highlights', '/tech-stack'];
@@ -11,6 +11,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .map((item) => ({
       url: `${SITE_URL}/highlights/${item.slug}`,
     }));
+  const projectRoutes = projects.map((item) => ({
+    url: `${SITE_URL}/projects/${item.slug}`,
+  }));
 
-  return [...staticRoutes, ...highlightRoutes];
+  return [...staticRoutes, ...highlightRoutes, ...projectRoutes];
 }
