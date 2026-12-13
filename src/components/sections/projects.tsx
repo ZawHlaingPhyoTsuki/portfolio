@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { HugeiconsIcon } from '@hugeicons/react';
 import { ArrowRight01Icon, ArrowUpRight01Icon } from '@hugeicons/core-free-icons';
-import { projects } from '@/data';
+import { visibleProjects } from '@/data';
 import type { Project } from '@/types';
 import { findSkill } from '@/data/lib/skill-icons';
 import { SectionHeading } from '@/components/section-heading';
@@ -16,10 +16,8 @@ function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="h-full">
       <SpotlightCard className="group flex h-full w-full flex-col gap-2 transition-all duration-300 hover:-translate-y-0.5 hover:border-foreground/20 hover:shadow-md">
-        <a
-          href={project.liveUrl}
-          target="_blank"
-          rel="noopener noreferrer"
+        <Link
+          href={`/projects/${project.slug}`}
           aria-label={project.title}
           className="block overflow-hidden rounded-lg border border-border"
         >
@@ -29,19 +27,17 @@ function ProjectCard({ project }: { project: Project }) {
             width={800}
             height={400}
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-            className="h-40 w-full object-cover object-top transition-transform duration-500 ease-out group-hover/image:scale-105"
+            className="h-40 w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105"
           />
-        </a>
+        </Link>
 
         <div className="mt-1 flex flex-1 flex-col px-2">
-          <a
-            href={project.liveUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href={`/projects/${project.slug}`}
             className="rounded-sm text-lg font-semibold leading-none tracking-tight text-foreground outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring/50"
           >
             {project.title}
-          </a>
+          </Link>
           <p className="mt-1.5 text-xs font-semibold text-foreground/80">{project.role}</p>
           <p className="mt-1 text-sm text-muted-foreground">{project.description}</p>
 
@@ -68,30 +64,34 @@ function ProjectCard({ project }: { project: Project }) {
         <div className="mt-auto">
           <div className="mb-1 mt-1.5 h-px w-full bg-border" />
           <div className="flex min-h-9 items-center justify-end gap-3 px-2 pb-1">
-            <a
-              href={project.liveUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex items-center gap-1 rounded-sm font-mono text-2xs uppercase tracking-widest text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/50"
-            >
-              <span>Visit Site</span>
-              <HugeiconsIcon
-                icon={ArrowUpRight01Icon}
-                className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              />
-            </a>
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex items-center gap-1 rounded-sm font-mono text-2xs uppercase tracking-widest text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/50"
-            >
-              <span>Source</span>
-              <HugeiconsIcon
-                icon={ArrowUpRight01Icon}
-                className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              />
-            </a>
+            {project.liveUrl ? (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-1 rounded-sm font-mono text-2xs uppercase tracking-widest text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/50"
+              >
+                <span>Visit Site</span>
+                <HugeiconsIcon
+                  icon={ArrowUpRight01Icon}
+                  className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+              </a>
+            ) : null}
+            {project.githubUrl ? (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-1 rounded-sm font-mono text-2xs uppercase tracking-widest text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/50"
+              >
+                <span>Source</span>
+                <HugeiconsIcon
+                  icon={ArrowUpRight01Icon}
+                  className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+              </a>
+            ) : null}
           </div>
         </div>
       </SpotlightCard>
@@ -108,15 +108,15 @@ export function Projects({
   showExplore?: boolean;
   showHeading?: boolean;
 }) {
-  const items = limit ? projects.slice(0, limit) : projects;
-  const remaining = projects.length - items.length;
+  const items = limit ? visibleProjects.slice(0, limit) : visibleProjects;
+  const remaining = visibleProjects.length - items.length;
 
   return (
     <section id="projects" className="scroll-mt-20">
       {showHeading && <SectionHeading className="mb-5 sm:mb-6">Projects</SectionHeading>}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
         {items.map((project) => (
-          <ProjectCard key={project.title} project={project} />
+          <ProjectCard key={project.slug} project={project} />
         ))}
       </div>
       {showExplore && remaining > 0 && (

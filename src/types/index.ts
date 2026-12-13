@@ -36,15 +36,26 @@ export interface Highlight {
   hrefLabel?: string;
 }
 
+export interface ProjectRepo {
+  owner: string;
+  name: string;
+  branch?: string;
+}
+
 export interface Project {
+  slug: string;
   title: string;
   role: string;
   description: string;
   image: string;
   technologies: SkillName[];
-  liveUrl: string;
-  githubUrl: string;
+  liveUrl?: string;
+  githubUrl?: string;
   featured?: boolean;
+  repo?: ProjectRepo;
+  codeViewer?: boolean;
+  hidden?: boolean;
+  status?: string;
 }
 
 export interface TechItem {

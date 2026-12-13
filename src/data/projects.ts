@@ -2,6 +2,7 @@ import { Project } from '@/types';
 
 export const projects: Project[] = [
   {
+    slug: 'tcl-guide',
     title: 'TCL Guide',
     role: 'Full-Stack Developer',
     description:
@@ -25,9 +26,13 @@ export const projects: Project[] = [
     ],
     liveUrl: 'http://tcl-guide.vercel.app',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/tcl-guide',
+    repo: { owner: 'ZawHlaingPhyoTsuki', name: 'tcl-guide' },
+    codeViewer: true,
+    status: 'live',
     featured: true,
   },
   {
+    slug: 'tanstack-start-firecrawl',
     title: 'Recall: TanStack Start Firecrawl',
     role: 'Full-Stack Developer',
     description:
@@ -44,9 +49,13 @@ export const projects: Project[] = [
     ],
     liveUrl: 'https://tanstack-start-firecrawl.vercel.app/',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/tanstack-start-firecrawl',
+    repo: { owner: 'ZawHlaingPhyoTsuki', name: 'tanstack-start-firecrawl' },
+    codeViewer: true,
+    status: 'live',
     featured: true,
   },
   {
+    slug: 'car-dealership-management-system',
     title: 'Car Dealership Management App',
     role: 'Full-Stack Developer',
     description:
@@ -64,9 +73,13 @@ export const projects: Project[] = [
     ],
     liveUrl: 'https://7hrs-automobile.vercel.app',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/Car-Dealership-Management-System',
+    repo: { owner: 'ZawHlaingPhyoTsuki', name: 'Car-Dealership-Management-System' },
+    codeViewer: true,
+    hidden: true,
     featured: true,
   },
   {
+    slug: 'nest-flow-utility-management-system',
     title: 'Nest Flow Utility Management System',
     role: 'Backend Developer',
     description: 'Property utility billing platform with REST APIs, auth, and Swagger docs.',
@@ -74,9 +87,13 @@ export const projects: Project[] = [
     technologies: ['React', 'TypeScript', 'Express', 'Prisma', 'PostgreSQL', 'Zod'],
     liveUrl: 'https://node-utility-management-system-fye1.onrender.com/docs',
     githubUrl: 'https://github.com/one-project-one-month/Node-Utility-Management-System',
+    repo: { owner: 'one-project-one-month', name: 'Node-Utility-Management-System' },
+    codeViewer: true,
+    status: 'live',
     featured: true,
   },
   {
+    slug: 'break-even-point-calculator',
     title: 'Break Even Point Calculator',
     role: 'Developer',
     description:
@@ -85,8 +102,11 @@ export const projects: Project[] = [
     technologies: ['Next.js', 'Zustand', 'Jest', 'React Hook Form', 'Zod'],
     liveUrl: 'https://break-even-calculator-eta.vercel.app/',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/Break-Even-Calculator',
+    repo: { owner: 'ZawHlaingPhyoTsuki', name: 'Break-Even-Calculator' },
+    codeViewer: true,
   },
   {
+    slug: 'portfolio-website',
     title: 'Portfolio Website',
     role: 'Developer',
     description: 'This portfolio, built with Next.js, shadcn UI, and Motion.',
@@ -94,5 +114,47 @@ export const projects: Project[] = [
     technologies: ['Next.js', 'shadcn UI', 'Motion'],
     liveUrl: 'https://www.zawhlaingphyo.dev/',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/portfolio',
+    repo: { owner: 'ZawHlaingPhyoTsuki', name: 'portfolio' },
+    codeViewer: true,
+  },
+  {
+    slug: 'kbu-hackathon-platform',
+    title: 'KBU Hackathon Platform',
+    role: '[TODO: confirm role]',
+    description:
+      'Event platform for the KBU hackathon, covering public event pages, team registration, submissions, and organizer workflows.',
+    image: '/placeholder.svg',
+    technologies: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'BetterAuth', 'TailwindCSS'],
+    liveUrl: 'https://hackathon.kbu.ac.th/',
+    githubUrl: 'https://github.com/kbu-portal-init/kbu-hackathons',
+    repo: { owner: 'kbu-portal-init', name: 'kbu-hackathons' },
+    codeViewer: true,
+    status: 'live',
+  },
+  {
+    slug: 'envvault',
+    title: 'EnvVault',
+    role: 'Developer',
+    description:
+      'Local-first desktop app for storing and managing .env files in an encrypted SQLite vault on your machine.',
+    image: '/placeholder.svg',
+    technologies: ['Tauri', 'Rust', 'React', 'TypeScript', 'TailwindCSS', 'shadcn UI', 'SQLite'],
+    githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/env-vault',
+    repo: { owner: 'ZawHlaingPhyoTsuki', name: 'env-vault' },
+    codeViewer: true,
+  },
+  {
+    slug: 'expense-tracker',
+    title: 'Expense Tracker',
+    role: 'Developer',
+    description:
+      'Personal expense tracker Android app with local SQLite storage, category breakdowns, and month-to-month comparisons.',
+    image: '/placeholder.svg',
+    technologies: ['Expo', 'React Native', 'TypeScript', 'SQLite', 'Drizzle'],
+    githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/expense-tracker',
+    repo: { owner: 'ZawHlaingPhyoTsuki', name: 'expense-tracker' },
+    codeViewer: true,
   },
 ];
+
+export const visibleProjects = projects.filter((project) => !project.hidden);

@@ -1,0 +1,34 @@
+## Summary
+
+KBU Hackathon Platform is the web platform for a KBU hackathon event. It provides public event information, team registration and workspace, and organizer and administrator panels.
+
+## Problem
+
+The event needed a single place for public information, participant registration, team submissions, and organizer operations.
+
+## Approach
+
+- Built the application with Next.js App Router, TypeScript, and Tailwind CSS v4.
+- Used Prisma 7 with PostgreSQL for data storage.
+- Used Better Auth for authentication.
+- Separated access by area: public routes, account routes, participant team workspace, management panel, admin routes, and stage routes.
+
+## Architecture
+
+- Public area: event pages, announcements, resources, gallery, credits, and kickoff countdown.
+- Participant area: team workspace for cards, gallery, guide, submission, settings, and notifications.
+- Management/admin area: panels for announcements, gallery, winners, organizers, registrations, teams, event settings, and audits.
+- Stage area: full-screen routes for kickoff, pitch day, judge/team presentations, and winner reveal.
+- Supporting endpoints: authentication, gallery reads/downloads, uploads, kickoff, and realtime transport.
+
+## Challenges
+
+- [TODO: add project-specific challenges from development notes.]
+
+## Result
+
+- [TODO: add outcome or usage details.]
+
+## What I'd change
+
+- [TODO: add retrospective notes.]

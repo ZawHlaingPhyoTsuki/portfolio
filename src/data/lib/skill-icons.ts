@@ -39,6 +39,8 @@ export const skillsData = {
       { name: 'TanStack Table', icon: '/skills/reactquery.svg' },
       { name: 'TanStack Form', icon: '/skills/tanstack-form.svg' },
       { name: 'Motion', icon: '/skills/motion.svg' },
+      { name: 'React Native' },
+      { name: 'Expo' },
     ],
   },
   backend: {
@@ -56,6 +58,7 @@ export const skillsData = {
       { name: 'GraphQL', icon: '/skills/GraphQL-Dark.svg' },
       { name: 'Apollo', icon: '/skills/Apollo.svg' },
       { name: 'BetterAuth', icon: '/skills/BetterAuth.svg' },
+      { name: 'Rust' },
     ],
   },
   databases: {
@@ -68,6 +71,7 @@ export const skillsData = {
       { name: 'SQLite', icon: '/skills/SQLite.svg' },
       { name: 'Prisma', icon: '/skills/Prisma.svg' },
       { name: 'Mongoose', icon: '/skills/MongoDB.svg' },
+      { name: 'Drizzle' },
     ],
   },
   tools: {
@@ -105,6 +109,8 @@ export const skillsData = {
         iconDark: '/skills/neon-logomark-dark-color.svg',
       },
       { name: 'Turborepo', icon: '/skills/turborepo-icon.svg' },
+      { name: 'Tauri' },
+      { name: 'Cloudflare R2' },
     ],
   },
 } as const satisfies Skills;

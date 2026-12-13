@@ -1,0 +1,35 @@
+## Summary
+
+Expense Tracker is a personal expense tracker Android app built with Expo and React Native. Data is stored locally in SQLite on the device.
+
+## Problem
+
+The app provides a local way to record daily expenses, review monthly totals, and compare spending without relying on a remote backend.
+
+## Approach
+
+- Built the Android app with Expo, React Native, and Expo Router.
+- Stored expenses in a local SQLite database (`app.db`) managed by Expo SQLite and Drizzle ORM.
+- Stored amounts as integer minor units (`satang`/cents) to avoid floating-point errors.
+- Added Daily and Months views for totals, category breakdowns, and month-to-month comparison.
+- Added an expense form that supports quick sums (for example `45+25`), category selection, date selection, and an optional note.
+
+## Architecture
+
+- `src/app`: Expo Router routes (root layout and tab screens).
+- `src/db`: SQLite client and Drizzle schema.
+- `src/components`: UI components for expense rows, modal, charts, and themed primitives.
+- `src/lib`: money/date/category helpers.
+- `drizzle/`: generated SQL migrations and migration metadata, applied at app startup before the UI is shown.
+
+## Challenges
+
+- [TODO: add project-specific challenges from development notes.]
+
+## Result
+
+- [TODO: add outcome or usage details.]
+
+## What I'd change
+
+- [TODO: add retrospective notes.]

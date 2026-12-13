@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { HugeiconsIcon } from '@hugeicons/react';
 import { ArrowUpRight01Icon } from '@hugeicons/core-free-icons';
 import type { Project } from '@/types';
@@ -58,21 +59,26 @@ export function Featured({ items }: { items: FeaturedItem[] }) {
                 {isActive ? (
                   <div className="flex flex-col gap-1 text-white">
                     <p className="text-xs font-medium text-white/75">{project.role}</p>
-                    <p className="text-lg font-semibold leading-tight sm:text-xl">
+                    <Link
+                      href={`/projects/${project.slug}`}
+                      className="pointer-events-auto text-lg font-semibold leading-tight text-white outline-none hover:underline focus-visible:ring-2 focus-visible:ring-white/70 sm:text-xl"
+                    >
                       {project.title}
-                    </p>
+                    </Link>
                     <p className="line-clamp-2 hidden text-sm text-white/75 sm:block">
                       {project.description}
                     </p>
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="pointer-events-auto mt-1.5 inline-flex w-fit items-center gap-1 rounded-sm text-xs font-medium text-white outline-none hover:underline focus-visible:ring-2 focus-visible:ring-white/70"
-                    >
-                      Visit site
-                      <HugeiconsIcon icon={ArrowUpRight01Icon} className="h-3.5 w-3.5" />
-                    </a>
+                    {project.liveUrl ? (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="pointer-events-auto mt-1.5 inline-flex w-fit items-center gap-1 rounded-sm text-xs font-medium text-white outline-none hover:underline focus-visible:ring-2 focus-visible:ring-white/70"
+                      >
+                        Visit site
+                        <HugeiconsIcon icon={ArrowUpRight01Icon} className="h-3.5 w-3.5" />
+                      </a>
+                    ) : null}
                   </div>
                 ) : (
                   <div className="flex flex-col text-white">

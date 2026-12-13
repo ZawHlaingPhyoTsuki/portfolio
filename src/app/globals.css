@@ -168,3 +168,36 @@
     display: none;
   }
 }
+
+.shiki,
+.shiki span {
+  color: var(--shiki-light);
+  background-color: var(--shiki-light-bg);
+}
+
+.dark .shiki,
+.dark .shiki span {
+  color: var(--shiki-dark);
+  background-color: var(--shiki-dark-bg);
+}
+
+.shiki {
+  overflow-x: auto;
+}
+
+.shiki code {
+  display: grid;
+  min-width: max-content;
+  counter-reset: line;
+}
+
+.shiki .line::before {
+  display: inline-block;
+  width: 2.5rem;
+  margin-right: 1rem;
+  text-align: right;
+  color: var(--muted-foreground);
+  opacity: 0.6;
+  counter-increment: line;
+  content: counter(line);
+}

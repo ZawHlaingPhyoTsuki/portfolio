@@ -1,0 +1,34 @@
+## Summary
+
+TCL Guide is a local discovery platform for Tachileik, Myanmar. The project is a monorepo with a Next.js web app and a NestJS modular monolith API.
+
+## Problem
+
+Business listings and local information were scattered, so the project aims to put them into one searchable directory with a map.
+
+## Approach
+
+- Built a web frontend with Next.js, TailwindCSS, and shadcn/ui components owned by the web app.
+- Built a backend API with NestJS (Express adapter) as a modular monolith.
+- Used Prisma with PostgreSQL for data access.
+- Added authentication with Better-Auth (`@thallesp/nestjs-better-auth`).
+- Managed the monorepo with Turborepo and pnpm.
+
+## Architecture
+
+- `apps/web`: Next.js frontend.
+- `apps/server`: NestJS API (modular monolith) that owns auth and Prisma.
+- Shared tooling: Oxlint/Oxfmt for linting and formatting, Husky for git hooks.
+- Local development runs the web app at `http://localhost:3001` and the API at `http://localhost:3000`.
+
+## Challenges
+
+- [TODO: add project-specific challenges from development notes.]
+
+## Result
+
+- [TODO: add outcome or usage details.]
+
+## What I'd change
+
+- [TODO: add retrospective notes.]
