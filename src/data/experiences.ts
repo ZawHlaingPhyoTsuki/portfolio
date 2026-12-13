@@ -15,7 +15,7 @@ export const experiences: Experience[] = [
     company: 'Kasem Bundit University Hackathon',
     companyUrl: 'https://github.com/kbu-portal-init/kbu-hackathons',
     location: 'Bangkok, Thailand',
-    period: '2026 Sep - Present',
+    period: '2026 Sep - 2026 Dec',
     description: [
       'Developed a full-stack hackathon event platform for Kasem Bundit University.',
       'Built event discovery, team management, participant registration, project submission, and announcement features.',

@@ -13,11 +13,13 @@ import { buttonVariants } from '@/components/ui/button';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
 
 function ProjectCard({ project }: { project: Project }) {
+  const href = project.liveUrl ?? project.githubUrl;
+
   return (
     <article className="h-full">
       <SpotlightCard className="group flex h-full w-full flex-col gap-2 transition-all duration-300 hover:-translate-y-0.5 hover:border-foreground/20 hover:shadow-md">
         <a
-          href={project.liveUrl}
+          href={href}
           target="_blank"
           rel="noopener noreferrer"
           aria-label={project.title}
@@ -29,13 +31,14 @@ function ProjectCard({ project }: { project: Project }) {
             width={800}
             height={400}
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+            unoptimized={project.image.endsWith('.svg')}
             className="h-40 w-full object-cover object-top transition-transform duration-500 ease-out group-hover/image:scale-105"
           />
         </a>
 
         <div className="mt-1 flex flex-1 flex-col px-2">
           <a
-            href={project.liveUrl}
+            href={href}
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-sm text-lg font-semibold leading-none tracking-tight text-foreground outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring/50"
@@ -68,18 +71,20 @@ function ProjectCard({ project }: { project: Project }) {
         <div className="mt-auto">
           <div className="mb-1 mt-1.5 h-px w-full bg-border" />
           <div className="flex min-h-9 items-center justify-end gap-3 px-2 pb-1">
-            <a
-              href={project.liveUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex items-center gap-1 rounded-sm font-mono text-2xs uppercase tracking-widest text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/50"
-            >
-              <span>Visit Site</span>
-              <HugeiconsIcon
-                icon={ArrowUpRight01Icon}
-                className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              />
-            </a>
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-1 rounded-sm font-mono text-2xs uppercase tracking-widest text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/50"
+              >
+                <span>Visit Site</span>
+                <HugeiconsIcon
+                  icon={ArrowUpRight01Icon}
+                  className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+              </a>
+            )}
             <a
               href={project.githubUrl}
               target="_blank"

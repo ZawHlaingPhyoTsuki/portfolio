@@ -2,6 +2,25 @@ import { Project } from '@/types';
 
 export const projects: Project[] = [
   {
+    title: 'KBU Hackathon Platform',
+    role: 'Full-Stack Developer',
+    description:
+      'Event platform for KBU Hackathon with registration, team workspaces, submissions, and organizer panels.',
+    image: '/highlights/hackathons/cover.png',
+    technologies: [
+      'Next.js',
+      'TypeScript',
+      'Prisma',
+      'PostgreSQL',
+      'BetterAuth',
+      'TailwindCSS',
+      'Docker',
+    ],
+    liveUrl: 'https://hackathon.kbu.ac.th/',
+    githubUrl: 'https://github.com/kbu-portal-init/kbu-hackathons',
+    featured: true,
+  },
+  {
     title: 'TCL Guide',
     role: 'Full-Stack Developer',
     description:
@@ -25,6 +44,16 @@ export const projects: Project[] = [
     ],
     liveUrl: 'http://tcl-guide.vercel.app',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/tcl-guide',
+    featured: true,
+  },
+  {
+    title: 'Nest Flow Utility Management System',
+    role: 'Backend Developer',
+    description: 'Property utility billing platform with REST APIs, auth, and Swagger docs.',
+    image: '/projects/nest-flow.jpg',
+    technologies: ['React', 'TypeScript', 'Express', 'Prisma', 'PostgreSQL', 'Zod'],
+    liveUrl: 'https://node-utility-management-system-fye1.onrender.com/docs',
+    githubUrl: 'https://github.com/one-project-one-month/Node-Utility-Management-System',
     featured: true,
   },
   {
@@ -67,16 +96,6 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    title: 'Nest Flow Utility Management System',
-    role: 'Backend Developer',
-    description: 'Property utility billing platform with REST APIs, auth, and Swagger docs.',
-    image: '/projects/nest-flow.jpg',
-    technologies: ['React', 'TypeScript', 'Express', 'Prisma', 'PostgreSQL', 'Zod'],
-    liveUrl: 'https://node-utility-management-system-fye1.onrender.com/docs',
-    githubUrl: 'https://github.com/one-project-one-month/Node-Utility-Management-System',
-    featured: true,
-  },
-  {
     title: 'Break Even Point Calculator',
     role: 'Developer',
     description:
@@ -94,5 +113,31 @@ export const projects: Project[] = [
     technologies: ['Next.js', 'shadcn UI', 'Motion'],
     liveUrl: 'https://www.zawhlaingphyo.dev/',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/portfolio',
+  },
+  {
+    title: 'EnvVault',
+    role: 'Full-Stack Developer',
+    description:
+      'Desktop app for keeping project .env files in one encrypted local vault instead of scattered across branches and folders.',
+    image: '/projects/envvault-placeholder.svg',
+    technologies: [
+      'Tauri',
+      'Rust',
+      'React',
+      'TypeScript',
+      'TailwindCSS',
+      'SQLite',
+      'TanStack Query',
+    ],
+    githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/env-vault',
+  },
+  {
+    title: 'Expense Tracker',
+    role: 'Mobile Developer',
+    description:
+      'Android app for tracking daily, weekly, and monthly spending. Built for my dorm life and later used by friends too.',
+    image: '/projects/expense-tracker-placeholder.svg',
+    technologies: ['React Native', 'Expo', 'TypeScript', 'SQLite', 'Drizzle'],
+    githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/expense-tracker',
   },
 ];
