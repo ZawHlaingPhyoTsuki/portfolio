@@ -75,7 +75,7 @@ export const highlights: Highlight[] = [
   //   title: 'Car Dealership Management App',
   //   description:
   //     'Production admin dashboard for a real client at Banana Coder — car inventory, employee records, expenses, and profit analytics.',
-  //   image: '/projects/7hr.png',
+  //   image: '/projects/car-dealership/cover.png',
   //   href: 'https://7hrs-automobile.vercel.app',
   //   hrefLabel: 'Visit site',
   // },
@@ -85,7 +85,7 @@ export const highlights: Highlight[] = [
     title: 'TCL Guide',
     description:
       'Local discovery platform for Tachileik, Myanmar, bringing scattered business listings into one searchable directory on Map.',
-    image: '/projects/tcl-guide1.png',
+    image: '/projects/tcl-guide/cover.png',
     href: 'http://tcl-guide.vercel.app',
     hrefLabel: 'Visit site',
   },

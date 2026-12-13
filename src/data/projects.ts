@@ -25,7 +25,7 @@ export const projects: Project[] = [
     role: 'Full-Stack Developer',
     description:
       'Local discovery platform for Tachileik, Myanmar, bringing scattered business listings into one searchable directory on Map',
-    image: '/projects/tcl-guide1.png',
+    image: '/projects/tcl-guide/cover.png',
     technologies: [
       'Next.js',
       'NestJS',
@@ -50,7 +50,7 @@ export const projects: Project[] = [
     title: 'Nest Flow Utility Management System',
     role: 'Backend Developer',
     description: 'Property utility billing platform with REST APIs, auth, and Swagger docs.',
-    image: '/projects/nest-flow.jpg',
+    image: '/projects/nest-flow/cover.jpg',
     technologies: ['React', 'TypeScript', 'Express', 'Prisma', 'PostgreSQL', 'Zod'],
     liveUrl: 'https://node-utility-management-system-fye1.onrender.com/docs',
     githubUrl: 'https://github.com/one-project-one-month/Node-Utility-Management-System',
@@ -61,7 +61,7 @@ export const projects: Project[] = [
     role: 'Full-Stack Developer',
     description:
       'Read-it-later library that scrapes URLs into clean Markdown with AI summaries and tags.',
-    image: '/projects/tanstack-start-firecrawl.png',
+    image: '/projects/tanstack-start-firecrawl/cover.png',
     technologies: [
       'TanStack Start',
       'Firecrawl',
@@ -80,7 +80,7 @@ export const projects: Project[] = [
     role: 'Full-Stack Developer',
     description:
       'Admin dashboard for car inventory, employee records, expense tracking, and profit analytics.',
-    image: '/projects/7hr.png',
+    image: '/projects/car-dealership/cover.png',
     technologies: [
       'Next.js',
       'Prisma',
@@ -100,7 +100,7 @@ export const projects: Project[] = [
     role: 'Developer',
     description:
       "Break-even calculator that finds a product's profit point from cost and sales price, with tested form logic.",
-    image: '/projects/break-even-point-calculator.png',
+    image: '/projects/break-even-calculator/cover.png',
     technologies: ['Next.js', 'Zustand', 'Jest', 'React Hook Form', 'Zod'],
     liveUrl: 'https://break-even-calculator-eta.vercel.app/',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/Break-Even-Calculator',
@@ -109,7 +109,7 @@ export const projects: Project[] = [
     title: 'Portfolio Website',
     role: 'Developer',
     description: 'This portfolio, built with Next.js, shadcn UI, and Motion.',
-    image: '/projects/portfolio.png',
+    image: '/projects/portfolio/cover.png',
     technologies: ['Next.js', 'shadcn UI', 'Motion'],
     liveUrl: 'https://www.zawhlaingphyo.dev/',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/portfolio',
@@ -119,7 +119,7 @@ export const projects: Project[] = [
     role: 'Full-Stack Developer',
     description:
       'Desktop app for keeping project .env files in one encrypted local vault instead of scattered across branches and folders.',
-    image: '/projects/envvault-placeholder.svg',
+    image: '/projects/envvault/image.png',
     technologies: [
       'Tauri',
       'Rust',
@@ -136,7 +136,7 @@ export const projects: Project[] = [
     role: 'Mobile Developer',
     description:
       'Android app for tracking daily, weekly, and monthly spending. Built for my dorm life and later used by friends too.',
-    image: '/projects/expense-tracker-placeholder.svg',
+    image: '/projects/expense-tracker/02.jpeg',
     technologies: ['React Native', 'Expo', 'TypeScript', 'SQLite', 'Drizzle'],
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/expense-tracker',
   },
