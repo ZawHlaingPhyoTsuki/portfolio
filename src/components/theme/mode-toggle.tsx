@@ -6,14 +6,13 @@ import { Moon02Icon, Sun01Icon } from '@hugeicons/core-free-icons';
 
 export function ModeToggle() {
   const { resolvedTheme, setTheme } = useTheme();
-  const isDark = resolvedTheme === 'dark';
 
   return (
     <button
       type="button"
-      title={isDark ? 'Switch to light' : 'Switch to dark'}
-      aria-label={isDark ? 'Switch to light theme' : 'Switch to dark theme'}
-      onClick={() => setTheme(isDark ? 'light' : 'dark')}
+      title="Toggle theme"
+      aria-label="Toggle theme"
+      onClick={() => setTheme(resolvedTheme === 'dark' ? 'light' : 'dark')}
       className="relative flex h-8 w-8 items-center justify-center rounded-sm text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/50"
     >
       <HugeiconsIcon

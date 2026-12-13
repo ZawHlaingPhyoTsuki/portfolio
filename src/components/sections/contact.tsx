@@ -14,8 +14,7 @@ export function Contact() {
         <div className="space-y-4">
           <p className="max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
             Available for freelance web development and full-stack projects, from new builds to
-            existing websites. I also help improve SEO, Google Search visibility, and Google
-            Business Profile presence.
+            existing websites.
           </p>
         </div>
 

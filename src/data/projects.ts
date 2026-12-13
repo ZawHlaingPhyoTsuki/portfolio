@@ -2,11 +2,92 @@ import { Project } from '@/types';
 
 export const projects: Project[] = [
   {
+    title: 'KBU Hackathon Platform',
+    slug: 'kbu-hackathon-platform',
+    role: 'Full-Stack Developer',
+    description:
+      'Event platform for KBU Hackathon with registration, team workspaces, submissions, and organizer panels.',
+    image: '/highlights/hackathons/cover.png',
+    technologies: [
+      'Next.js',
+      'TypeScript',
+      'Prisma',
+      'PostgreSQL',
+      'BetterAuth',
+      'TailwindCSS',
+      'Docker',
+    ],
+    liveUrl: 'https://hackathon.kbu.ac.th/',
+    githubUrl: 'https://github.com/kbu-portal-init/kbu-hackathons',
+    featured: true,
+    highlights: [
+      'Registration, team workspaces, submissions, and organizer panels for the university hackathon.',
+      'Built with the student IT team and hosted on the university server.',
+    ],
+    screenshots: [
+      { src: '/projects/hackathon/home-page.png', alt: 'KBU Hackathon home page' },
+      { src: '/projects/hackathon/participant-panel.png', alt: 'KBU Hackathon participant panel' },
+      { src: '/projects/hackathon/organizer-panel.png', alt: 'KBU Hackathon organizer panel' },
+      { src: '/projects/hackathon/admin-panel.png', alt: 'KBU Hackathon admin panel' },
+      { src: '/projects/hackathon/winners.png', alt: 'KBU Hackathon winners page' },
+    ],
+  },
+  {
+    title: 'EnvVault',
+    slug: 'envvault',
+    role: 'Full-Stack Developer',
+    description:
+      'Desktop app for keeping project .env files in one encrypted local vault instead of scattered across branches and folders.',
+    image: '/projects/envvault/image.png',
+    technologies: [
+      'Tauri',
+      'Rust',
+      'React',
+      'TypeScript',
+      'TailwindCSS',
+      'SQLite',
+      'TanStack Query',
+    ],
+    githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/env-vault',
+    highlights: [
+      'Encrypted local vault (AES-256-GCM) with the master key stored in the OS keychain.',
+      'Create projects and environments, then paste or copy .env content when needed.',
+      'Built for personal use to manage .env files across branches and projects.',
+    ],
+    screenshots: [
+      { src: '/projects/envvault/image.png', alt: 'EnvVault screenshot' },
+      { src: '/projects/envvault/image1.png', alt: 'EnvVault screenshot' },
+      { src: '/projects/envvault/autolock.png', alt: 'EnvVault auto-lock screenshot' },
+    ],
+  },
+  {
+    title: 'Expense Tracker',
+    slug: 'expense-tracker',
+    role: 'Mobile Developer',
+    description:
+      'Android app for tracking daily, weekly, and monthly spending. Built for my dorm life and later used by friends too.',
+    image: '/projects/expense-tracker/01.jpeg',
+    technologies: ['React Native', 'Expo', 'TypeScript', 'SQLite', 'Drizzle'],
+    githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/expense-tracker',
+    highlights: [
+      'Tracks spending by day, month, and category with local SQLite storage.',
+      'Supports quick amount entry, notes, themes, and light/dark mode.',
+      'Built for my dorm life and later used by friends.',
+    ],
+    screenshots: [
+      { src: '/projects/expense-tracker/01.jpeg', alt: 'Expense Tracker screenshot' },
+      { src: '/projects/expense-tracker/02.jpeg', alt: 'Expense Tracker screenshot' },
+      { src: '/projects/expense-tracker/03.jpeg', alt: 'Expense Tracker screenshot' },
+      { src: '/projects/expense-tracker/04.jpeg', alt: 'Expense Tracker screenshot' },
+    ],
+  },
+  {
     title: 'TCL Guide',
+    slug: 'tcl-guide',
     role: 'Full-Stack Developer',
     description:
       'Local discovery platform for Tachileik, Myanmar, bringing scattered business listings into one searchable directory on Map',
-    image: '/projects/tcl-guide1.png',
+    image: '/projects/tcl-guide/cover.png',
     technologies: [
       'Next.js',
       'NestJS',
@@ -26,13 +107,41 @@ export const projects: Project[] = [
     liveUrl: 'http://tcl-guide.vercel.app',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/tcl-guide',
     featured: true,
+    highlights: [
+      'Searchable local business directory for Tachileik, Myanmar.',
+      'Map-based discovery with a separate web app and API backend.',
+    ],
+    screenshots: [
+      { src: '/projects/tcl-guide/cover.png', alt: 'TCL Guide screenshot' },
+      { src: '/projects/tcl-guide/alt.png', alt: 'TCL Guide screenshot' },
+    ],
+  },
+  {
+    title: 'Nest Flow Utility Management System',
+    slug: 'nest-flow-utility-management-system',
+    role: 'Backend Developer',
+    description: 'Property utility billing platform with REST APIs, auth, and Swagger docs.',
+    image: '/projects/nest-flow/cover.jpg',
+    technologies: ['React', 'TypeScript', 'Express', 'Prisma', 'PostgreSQL', 'Zod'],
+    liveUrl: 'https://node-utility-management-system-fye1.onrender.com/docs',
+    githubUrl: 'https://github.com/one-project-one-month/Node-Utility-Management-System',
+    featured: true,
+    highlights: [
+      'REST APIs for property utility billing, with authentication and Swagger documentation.',
+      'Built as the backend for a One Project, One Month team build.',
+    ],
+    screenshots: [
+      { src: '/projects/nest-flow/cover.jpg', alt: 'Nest Flow screenshot' },
+      { src: '/projects/nest-flow/extra.jpg', alt: 'Nest Flow screenshot' },
+    ],
   },
   {
     title: 'Recall: TanStack Start Firecrawl',
+    slug: 'recall-tanstack-start-firecrawl',
     role: 'Full-Stack Developer',
     description:
       'Read-it-later library that scrapes URLs into clean Markdown with AI summaries and tags.',
-    image: '/projects/tanstack-start-firecrawl.png',
+    image: '/projects/tanstack-start-firecrawl/cover.png',
     technologies: [
       'TanStack Start',
       'Firecrawl',
@@ -45,13 +154,18 @@ export const projects: Project[] = [
     liveUrl: 'https://tanstack-start-firecrawl.vercel.app/',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/tanstack-start-firecrawl',
     featured: true,
+    highlights: [
+      'Saves URLs and turns them into clean Markdown for reading later.',
+      'Uses Firecrawl for scraping and the Vercel AI SDK for summaries and tags.',
+    ],
   },
   {
     title: 'Car Dealership Management App',
+    slug: 'car-dealership-management-app',
     role: 'Full-Stack Developer',
     description:
       'Admin dashboard for car inventory, employee records, expense tracking, and profit analytics.',
-    image: '/projects/7hr.png',
+    image: '/projects/car-dealership/cover.png',
     technologies: [
       'Next.js',
       'Prisma',
@@ -65,34 +179,38 @@ export const projects: Project[] = [
     liveUrl: 'https://7hrs-automobile.vercel.app',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/Car-Dealership-Management-System',
     featured: true,
-  },
-  {
-    title: 'Nest Flow Utility Management System',
-    role: 'Backend Developer',
-    description: 'Property utility billing platform with REST APIs, auth, and Swagger docs.',
-    image: '/projects/nest-flow.jpg',
-    technologies: ['React', 'TypeScript', 'Express', 'Prisma', 'PostgreSQL', 'Zod'],
-    liveUrl: 'https://node-utility-management-system-fye1.onrender.com/docs',
-    githubUrl: 'https://github.com/one-project-one-month/Node-Utility-Management-System',
-    featured: true,
+    highlights: [
+      'Admin dashboard for inventory, employee records, expenses, and profit analytics.',
+      'Built for a real client during my time at Banana Coder.',
+    ],
   },
   {
     title: 'Break Even Point Calculator',
+    slug: 'break-even-point-calculator',
     role: 'Developer',
     description:
       "Break-even calculator that finds a product's profit point from cost and sales price, with tested form logic.",
-    image: '/projects/break-even-point-calculator.png',
+    image: '/projects/break-even-calculator/cover.png',
     technologies: ['Next.js', 'Zustand', 'Jest', 'React Hook Form', 'Zod'],
     liveUrl: 'https://break-even-calculator-eta.vercel.app/',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/Break-Even-Calculator',
+    highlights: [
+      'Calculates a break-even point from cost and sales price.',
+      'Form logic covered with tests.',
+    ],
   },
   {
     title: 'Portfolio Website',
+    slug: 'portfolio-website',
     role: 'Developer',
     description: 'This portfolio, built with Next.js, shadcn UI, and Motion.',
-    image: '/projects/portfolio.png',
+    image: '/projects/portfolio/cover.png',
     technologies: ['Next.js', 'shadcn UI', 'Motion'],
     liveUrl: 'https://www.zawhlaingphyo.dev/',
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/portfolio',
+    highlights: [
+      'Personal portfolio for my work, projects, and highlights.',
+      'Built with Next.js, shadcn UI, and Motion.',
+    ],
   },
 ];

@@ -26,6 +26,12 @@ export interface Education {
 
 export type HighlightCategory = 'work' | 'builds' | 'community';
 
+export interface HighlightPhoto {
+  src: string;
+  alt: string;
+  ratio?: number;
+}
+
 export interface Highlight {
   category: HighlightCategory;
   period: string;
@@ -34,17 +40,25 @@ export interface Highlight {
   image: string;
   href?: string;
   hrefLabel?: string;
+  slug?: string;
+  details?: string[];
+  contributions?: string[];
+  photos?: HighlightPhoto[];
 }
 
 export interface Project {
   title: string;
+  slug: string;
   role: string;
   description: string;
+  longDescription?: string;
   image: string;
   technologies: SkillName[];
-  liveUrl: string;
+  liveUrl?: string;
   githubUrl: string;
   featured?: boolean;
+  highlights?: string[];
+  screenshots?: { src: string; alt: string }[];
 }
 
 export interface TechItem {
