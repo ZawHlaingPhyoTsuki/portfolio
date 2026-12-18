@@ -37,8 +37,8 @@ export const projects: Project[] = [
     slug: 'envvault',
     role: 'Full-Stack Developer',
     description:
-      'Desktop app for keeping project .env files in one encrypted local vault instead of scattered across branches and folders.',
-    image: '/projects/envvault/image.png',
+      'Personal desktop app for keeping project .env files in one encrypted local vault instead of scattered across branches and folders.',
+    image: '/projects/envvault/env.png',
     technologies: [
       'Tauri',
       'Rust',
@@ -50,14 +50,17 @@ export const projects: Project[] = [
     ],
     githubUrl: 'https://github.com/ZawHlaingPhyoTsuki/env-vault',
     highlights: [
-      'Encrypted local vault (AES-256-GCM) with the master key stored in the OS keychain.',
-      'Create projects and environments, then paste or copy .env content when needed.',
-      'Built for personal use to manage .env files across branches and projects.',
+      'Encrypted local vault (AES-256-GCM) with the master key stored in the OS keychain; manual lock and auto-lock.',
+      'Manage projects and environments: import/paste .env, reveal/copy values, compare environments, filter, and reorder keys.',
+      'Desktop workflow with keyboard shortcuts and local-only SQLite storage (no sync/telemetry).',
     ],
     screenshots: [
-      { src: '/projects/envvault/image.png', alt: 'EnvVault screenshot' },
-      { src: '/projects/envvault/image1.png', alt: 'EnvVault screenshot' },
-      { src: '/projects/envvault/autolock.png', alt: 'EnvVault auto-lock screenshot' },
+      { src: '/projects/envvault/lock-screen.png', alt: 'EnvVault lock screen' },
+      { src: '/projects/envvault/env.png', alt: 'EnvVault environment editor' },
+      { src: '/projects/envvault/new-environment.png', alt: 'EnvVault new environment dialog' },
+      { src: '/projects/envvault/new-env.png', alt: 'EnvVault new project dialog' },
+      { src: '/projects/envvault/compare.png', alt: 'EnvVault environment comparison' },
+      { src: '/projects/envvault/filter.png', alt: 'EnvVault filter view' },
     ],
   },
   {
